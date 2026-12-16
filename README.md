@@ -4,6 +4,12 @@ A desktop companion for the Waveshare ESP32-S3-Touch-AMOLED-1.75/1.75-B: animate
 
 Version **0.2.8** adds English/Czech display and network-setup interfaces. The hardware profile does **not** support the 1.75C variant.
 
+[![Illustration of the circular AMOLED display with animated eyes and a clock](docs/previews/esp-desk-buddy.webp)](docs/previews/esp-desk-buddy.webp)
+
+_Illustration of the round display. The firmware also supports touch controls and Home Assistant Assist._
+
+[Browse the full project catalog](https://github.com/Jirkas-prog/Jirkas-prog/blob/main/catalog.md)
+
 ## Build and configure
 
 Use ESPHome **2026.10.0**, pinned in `requirements.txt`:
