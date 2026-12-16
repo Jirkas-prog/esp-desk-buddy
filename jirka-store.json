@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "esp-desk-buddy",
+      "name": "ESP Desk Buddy",
+      "category": "esp32",
+      "description": "Kulatý dotykový displej s animovanýma očima, hodinami, BLE a hlasovým ovládáním přes Assist.",
+      "version": "0.2.8",
+      "kind": "link",
+      "repository": "https://github.com/Jirkas-prog/esp-desk-buddy",
+      "installUrl": "https://github.com/Jirkas-prog/esp-desk-buddy#build-and-configure",
+      "iconUrl": "https://raw.githubusercontent.com/Jirkas-prog/esp-desk-buddy/main/store/esp-desk-buddy/icon.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/Jirkas-prog/esp-desk-buddy/main/store/esp-desk-buddy/preview.jpg"
+    }
+  ]
+}
