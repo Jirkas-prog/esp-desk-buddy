@@ -4,8 +4,10 @@
     {
       "id": "esp-desk-buddy",
       "name": "ESP Desk Buddy",
+      "nameEn": "ESP Desk Buddy",
       "category": "esp32",
       "description": "Kulatý dotykový displej s animovanýma očima, hodinami, BLE a hlasovým ovládáním přes Assist.",
+      "descriptionEn": "A round touchscreen companion with animated eyes, a clock, Bluetooth presence detection and voice control through Home Assistant Assist.",
       "version": "0.2.8",
       "kind": "link",
       "repository": "https://github.com/Jirkas-prog/esp-desk-buddy",
